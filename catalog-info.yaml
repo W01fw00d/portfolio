@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: portfolio
+  annotations:
+    github.com/project-slug: W01fw00d/portfolio
+spec:
+  type: other
+  lifecycle: experimental
+  owner: W01fw00d-team
